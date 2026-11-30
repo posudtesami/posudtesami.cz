@@ -44,24 +44,28 @@ zdroje:
     datum: 2026-11-13
     druh: primarni
     url: "https://www.psp.cz/sqw/historie.sqw?o=10&T=365"
+    archiv: https://web.archive.org/web/20261130095514/https://www.psp.cz/sqw/historie.sqw?o=10&T=365
   - id: 7
     vydavatel: Nejvyšší kontrolní úřad
     titulek: "Kontrolní závěr z kontrolní akce 21/33 Peněžní prostředky státu a Evropské unie vynakládané v resortu Ministerstva zemědělství na podporu zpracování zemědělských produktů"
     datum: 2022-11-21
     druh: primarni
     url: "https://nku.gov.cz/assets/kon-zavery/k21033.pdf"
+    archiv: https://web.archive.org/web/20261130095522/https://nku.gov.cz/assets/kon-zavery/k21033.pdf
   - id: 8
     vydavatel: Hlídač státu
     titulek: "Hledání dotací: holding:26185610 AND „13. - Podpora zpracování zemědělských produktů“"
     datum: 2026-11-13
     druh: media
     url: "https://www.hlidacstatu.cz/dotace/hledat?Q=holding%3A26185610+AND+%2213.+-+Podpora+zpracov%C3%A1n%C3%AD+zem%C4%9Bd%C4%9Blsk%C3%BDch+produkt%C5%AF%22&order=3"
+    archiv: https://web.archive.org/web/20261130095547/https://www.hlidacstatu.cz/dotace/hledat?Q=holding%3A26185610+AND+%2213.+-+Podpora+zpracov%C3%A1n%C3%AD+zem%C4%9Bd%C4%9Blsk%C3%BDch+produkt%C5%AF%22&order=3
   - id: 9
     vydavatel: Hlídač státu
     titulek: "Hledání dotací: holding:26185610 AND „13. - Podpora zpracování zemědělských produktů“ AND rok:2022"
     datum: 2026-11-13
     druh: media
     url: "https://www.hlidacstatu.cz/dotace/hledat?Q=holding%3A26185610+AND+%2213.+-+Podpora+zpracov%C3%A1n%C3%AD+zem%C4%9Bd%C4%9Blsk%C3%BDch+produkt%C5%AF%22+AND+rok%3A2022&order=3"
+    archiv: https://web.archive.org/web/20261130095654/https://www.hlidacstatu.cz/dotace/hledat?Q=holding%3A26185610+AND+%2213.+-+Podpora+zpracov%C3%A1n%C3%AD+zem%C4%9Bd%C4%9Blsk%C3%BDch+produkt%C5%AF%22+AND+rok%3A2022&order=3
   - id: 10
     vydavatel: Hlídač státu
     titulek: "Hledání dotací: „13. - Podpora zpracování zemědělských produktů“ AND rok:2022"

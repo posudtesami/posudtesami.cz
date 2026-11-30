@@ -302,6 +302,7 @@ zdroje:
     datum: 2019-04-18
     druh: media
     url: https://www.seznamzpravy.cz/clanek/ministr-spravedlnosti-jan-knezinek-oznamil-demisi-70616
+    archiv: https://web.archive.org/web/20261130064213/https://www.seznamzpravy.cz/clanek/ministr-spravedlnosti-jan-knezinek-oznamil-demisi-70616?noredirect=1
   - id: 49
     vydavatel: Radio Prague International (Český rozhlas)
     titulek: "Justice minister‘s resignation raises concerns about possible political pressure on judiciary"
